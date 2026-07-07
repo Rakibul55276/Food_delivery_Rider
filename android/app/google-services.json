@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "239433875424",
+    "project_id": "food-delivery-rider-rakib",
+    "storage_bucket": "food-delivery-rider-rakib.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:239433875424:android:22a8079063bc41a3137585",
+        "android_client_info": {
+          "package_name": "com.example.food_delivery_rider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-rNHEf6WXREyVdvrzx9a-dIbnPIiRx0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
